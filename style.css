@@ -1,0 +1,999 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    background-color: solid white;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 10px;
+    z-index: 1000;
+
+}
+
+nav .header {
+    background-color: #f6f6f6;
+    height: 75px;
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 85%;
+    transform: translateX(7.7%);
+    padding: auto;
+    padding-left: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+
+
+
+}
+
+.header div {
+    border: 2px solid white;
+
+    list-style: none;
+
+}
+
+
+
+.a {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+
+    justify-content: center;
+    font-size: large;
+    font-weight: bold;
+
+    font-style: italic;
+
+
+
+
+}
+
+.a img {
+    background-color: #FFD741;
+    height: 40px;
+    width: 40px;
+
+
+}
+
+.b {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    margin-left: 210px;
+    padding: 0 10px;
+    justify-content: center;
+    cursor: pointer;
+
+    font-size: medium;
+}
+
+.b img {
+
+    height: 10px;
+    width: 10px;
+    cursor: pointer;
+}
+
+.c {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    justify-content: center;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.d {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    justify-content: center;
+    font-size: medium;
+    margin-left: 4px;
+    cursor: pointer;
+}
+
+.d img {
+    height: 10px;
+    width: 10px;
+}
+
+.e {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    justify-content: center;
+    font-size: medium;
+    cursor: pointer;
+
+}
+
+.e img {
+    height: 10px;
+    width: 10px;
+}
+
+.f {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    justify-content: center;
+    font-size: medium;
+    cursor: pointer;
+
+}
+
+.f img {
+    height: 10px;
+    width: 10px;
+}
+
+.g {
+    background-color: white;
+    display: flex;
+    align-items: center;
+
+    justify-content: center;
+    font-size: medium;
+    margin-left: 120px;
+    background-color: #FFD741;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.h {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: center;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.i {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    height: 15px;
+    width: 40px;
+    justify-content: center;
+    cursor: pointer;
+
+
+}
+
+.i img {
+    background-color: #FFD741;
+    height: 30px;
+    width: 30px;
+}
+
+.container {
+    background-color: white;
+
+    display: flex;
+    height: auto;
+    width: 88%;
+
+    margin: 60px 40px;
+    margin-bottom: 0%;
+    margin-left: 5%;
+    padding: 30px 10px;
+    text-align: center;
+
+    border-radius: 8px;
+}
+
+
+
+
+.container>div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.container div:first-child {
+    font-size: 50px;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.container p {
+    width: 50%;
+    margin-top: 50px;
+    line-height: 1.6;
+    font-size: 16px;
+    color: gray;
+    text-align: center;
+    padding: 0 100px;
+    font-style: italic;
+}
+
+.yellowbtn {
+    background-color: #FFD741;
+    height: 60px;
+    width: 400px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: large;
+    margin: 20px auto;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.dlultra {
+
+    height: 70px;
+    width: 700px;
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+}
+
+.imgu {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: x-large;
+    color: rgb(88, 88, 88);
+    cursor: pointer;
+
+}
+
+.dlultra div img {
+    background-color: #FFD741;
+    height: 60px;
+    width: 60px;
+    cursor: zoom-in;
+
+}
+
+.dlultra div:nth-child(2) {
+    margin-left: 10px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.dlultra div:nth-child(3) {
+    margin-left: 10px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.rid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 30px;
+    width: 93%;
+    height: 600px;
+
+    margin-top: 30px;
+    transform: translateX(3%);
+
+}
+
+.rid :first-child {
+
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :first-child div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :first-child div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :first-child div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.rid :first-child div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+
+
+/* second box of the grid */
+
+.rid :nth-child(2) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.rid :nth-child(2) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(2) div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :nth-child(2) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(2) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/* 3rd grid */
+
+.rid :nth-child(3) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(3) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(3) div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :nth-child(3) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(3) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/* 4th grid */
+
+
+.rid :nth-child(4) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(4) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(4) div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :nth-child(4) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(4) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/* 5th grid */
+
+.rid :nth-child(5) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(5) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(5) div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :nth-child(5) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(5) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/* 6th grid */
+.rid :nth-child(6) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(6) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(6) div:nth-child(2) {
+    color: gray;
+
+}
+
+.rid :nth-child(6) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(6) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/*7th grid */
+.rid :nth-child(7) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(7) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(7) div:nth-child(2) {
+    color: gray;
+}
+
+.rid :nth-child(7) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(7) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/*8th grid */
+.rid :nth-child(8) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(8) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(8) div:nth-child(2) {
+    color: gray;
+}
+
+.rid :nth-child(8) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(8) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/*9th grid */
+.rid :nth-child(9) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(9) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(9) div:nth-child(2) {
+    color: gray;
+}
+
+.rid :nth-child(9) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(9) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+/* 10th grid */
+.rid :nth-child(10) {
+    border-radius: 8px;
+    background-color: #f2f0ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rid :nth-child(10) div:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+}
+
+.rid :nth-child(10) div:nth-child(2) {
+    color: gray;
+}
+
+.rid :nth-child(10) div:nth-child(3) {
+    background-color: #FFD741;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rid :nth-child(10) div:nth-child(4) {
+    color: gray;
+    font-size: small;
+}
+
+
+/* subscribe box */
+.subscribe {
+
+    height: 200px;
+    width: 88%;
+    margin: 50px auto;
+    margin-top: 100px;
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+    padding: 30px 50px;
+    border-radius: 8px;
+    background-color: white;
+    text-align: center;
+    transform: translateX(2.5%);
+}
+
+.right {
+    width: 30%;
+    text-align: left;
+    margin-left: 8%;
+}
+
+.right :first-child {
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+.right :nth-child(2) {
+
+    color: gray;
+    font-size: small;
+    width: 400px;
+    line-height: 1.6;
+}
+
+.signup {
+    margin-left: 50px;
+    width: 50%;
+    text-align: left;
+
+    width: 350px;
+    background-color: #2e2e2e;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 42px 67px;
+
+}
+
+.signup :first-child {
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.signup :nth-child(2) {
+    color: gray;
+    font-size: small;
+    margin-top: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+
+.signup input {
+    height: 40px;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    padding: 0 10px;
+    font-size: medium;
+    margin-top: 10px;
+}
+
+.signup button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 80px;
+    border-radius: 8px;
+    border: none;
+    background-color: #FFD741;
+    margin-top: 10px;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.exe {
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    padding-top: 60px;
+
+}
+
+.righty {
+    width: 25%;
+    margin-left: 250px;
+
+
+    text-align: left;
+}
+
+.righty :first-child {
+    font-size: 34px;
+
+
+
+}
+
+.lefty {
+    width: 30%;
+
+    text-align: left;
+    margin-left: 90px;
+}
+
+.lefty :first-child {
+    font-size: 34px;
+}
+
+.lefty :nth-child(2),
+.righty :nth-child(2) {
+    color: rgb(14, 13, 13);
+
+    margin-top: 10px;
+}
+
+.exi {
+    width: 100%;
+    background-color: #f2f0ec !important;
+}
+
+/* FOOTER STYLES */
+.footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 60px 40px 20px;
+    margin-top: 80px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo {
+    background-color: #FFD741;
+    color: #1a1a1a;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footer-brand h2 {
+    background-color: #1a1a1a;
+    font-size: 24px;
+    margin: 0;
+}
+
+.footer-brand p {
+    background-color: #1a1a1a;
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.newsletter {
+    background-color: #1a1a1a;
+    margin-top: 20px;
+}
+
+.newsletter h3 {
+    background-color: #1a1a1a;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    background-color: #1a1a1a;
+    color: #cccccc;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    background-color: #1a1a1a;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+.newsletter-form input::placeholder {
+    color: #999999;
+    background-color: #ffffff;
+}
+
+.newsletter-form button {
+    padding: 12px 20px;
+    background-color: #FFD741;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: #ffeb3b;
+}
+
+.footer-links {
+    background-color: #1a1a1a;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer-links div {
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h4 {
+    background-color: #1a1a1a;
+    font-size: 16px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.footer-links a {
+    background-color: #1a1a1a;
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #FFD741;
+}
+
+.footer-bottom {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+    color: #999999;
+    font-size: 13px;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .lefty {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+}
